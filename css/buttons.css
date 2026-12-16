@@ -1,0 +1,14 @@
+/* === BOTONES === */
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--color-primario);
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.3s ease; /* La transición va en el estado base */
+}
+
+.btn:hover {
+    transform: translateY(-3px); /* Se eleva un poco al pasar el mouse */
+}
