@@ -1,9 +1,9 @@
 /* === FOOTER === */
-
 .main-footer {
-    display: flex;
-    justify-content: center;
-    padding: 1.5rem;
-    background-color: var(--color-oscuro);
-    color: white;
+  background-color: var(--color-dark);
+  border-top: 1px solid var(--color-primary-dark);
+  color: var(--color-muted);
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.9rem;
 }

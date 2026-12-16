@@ -1,51 +1,60 @@
-/* === CARDS === */
-
-section#productos {
-    padding: 1rem;
+#productos {
+  padding: 0 1rem 3rem;
 }
 
-/* Contenedor flex: las cards se alinean y se envuelven si no entran */
+/* Contenedor flex: las cards se alinean y pasan a la fila de abajo si no entran */
 .cards {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
 }
 
 /* Cada card es una columna: imagen arriba, texto abajo */
 .card {
-    flex: 1 1 300px;   /* pide 300px de base y reparte el espacio sobrante */
-    max-width: 400px;  /* evita que se estiren demasiado */
-    display: flex;
-    flex-direction: column;
-    background-color: white;
-    border-radius: 8px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
-    overflow: hidden;  /* recorta la imagen en las esquinas redondeadas */
-    transition: all 0.3s ease; /* la transición va en el estado base */
+  flex: 1 1 300px;  /* pide 300px de base y reparte el espacio sobrante */
+  max-width: 400px; /* evita que se estire demasiado */
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-primary-dark);
+  border-radius: 8px;
+  overflow: hidden; /* recorta la imagen en las esquinas redondeadas */
+  transition: transform 0.3s, border-color 0.3s;
 }
 
 .card:hover {
-    transform: translateY(-5px); /* se eleva al pasar el mouse */
+  transform: translateY(-5px);
+  border-color: var(--color-primary);
 }
 
 .card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover; /* se recorta sin deformarse */
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
 }
 
-/* Zona de texto de la card */
 .card-body {
-    display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
-    padding: 1rem;
-    flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  flex: 1;
+}
+
+.card-body h3 {
+  font-size: 1.6rem;
+  color: var(--color-primary);
+}
+
+.card-body p {
+  color: var(--color-muted);
 }
 
 /* El botón queda siempre al fondo, aunque los textos tengan distinto largo */
 .card-body .btn {
-    margin-top: auto;
-    align-self: flex-start;
+  margin-top: auto;
+  align-self: flex-start;
 }

@@ -1,14 +1,40 @@
-/* === BOTONES === */
 .btn {
-    display: inline-block;
-    padding: 0.75rem 1.5rem;
-    background-color: var(--color-primario);
-    color: white;
-    text-decoration: none;
-    cursor: pointer;
-    transition: all 0.3s ease; /* La transición va en el estado base */
+  display: inline-block;
+  padding: 0.8rem 1.8rem;
+  border: 2px solid transparent;
+  border-radius: 4px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.95rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  /* La transición va en el estado base, nunca en el hover (Clase 09) */
+  transition: transform 0.2s, background-color 0.2s, color 0.2s;
 }
 
-.btn:hover {
-    transform: translateY(-3px); /* Se eleva un poco al pasar el mouse */
+/* Botón principal: dorado con texto oscuro */
+.btn-primary {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-dark);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+/* Botón secundario: solo contorno dorado */
+.btn-secondary {
+  background-color: transparent;
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.btn-secondary:hover {
+  background-color: var(--color-primary);
+  color: var(--color-dark);
+  transform: translateY(-2px);
 }
