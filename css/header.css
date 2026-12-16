@@ -1,1 +1,25 @@
-/Header/
+/* === HEADER Y MENÚ === */
+
+.main-header {
+    background-color: var(--color-oscuro);
+    padding: 1rem;
+}
+
+/* La lista del menú pasa a fila con Flexbox */
+.main-header ul {
+    display: flex;
+    flex-wrap: wrap;           /* si no entran, pasan a la fila de abajo */
+    justify-content: center;   /* centra los links */
+    gap: 1.5rem;               /* espacio solo ENTRE los links */
+    list-style: none;          /* saca las viñetas */
+}
+
+.main-header a {
+    color: white;
+    text-decoration: none;     /* saca el subrayado */
+    transition: all 0.3s ease; /* la transición va en el estado base */
+}
+
+.main-header a:hover {
+    color: var(--color-primario);
+}

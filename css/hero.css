@@ -1,26 +1,23 @@
-/* === HERO === */
-
-/* Ocupa toda la altura de la pantalla y centra su contenido */
 #hero {
-    position: relative; /* Ancla para la imagen absoluta */
-    min-height: 100vh;
+    position: relative;
+    flex: 1;                    
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: flex-end;      
     text-align: center;
+    padding-bottom: 2rem;
 }
 
-/* La imagen se estira detrás de todo el Hero */
 .hero-img {
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover; /* Se recorta sin deformarse */
+    object-fit: cover; 
 }
 
-/* El texto va por encima de la imagen */
+
 .hero-content {
     position: relative;
     z-index: 1;
@@ -32,7 +29,7 @@
     color: white;
 }
 
-/* Título que se adapta al tamaño de la pantalla */
+
 .hero-content h1 {
     font-size: clamp(1.5rem, 5vw, 3rem);
 }
