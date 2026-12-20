@@ -8,13 +8,10 @@
 @import url('./gallery.css');
 @import url('./form.css');
 
-/* === VARIABLES Y ESTILOS GLOBALES === */
-
-/* Colores guardados en variables para reutilizarlos */
 :root {
     --color-primario: #bb9222;
-    --color-oscuro: #1e293b;
-    --color-claro: #dcdee0;
+    --color-oscuro: #96612B;
+    --color-claro: #000000;
 
     --max-width: 1100px;
 }

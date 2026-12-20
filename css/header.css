@@ -1,25 +1,82 @@
-/* === HEADER Y MENÚ === */
-
+/* ==========================================================================
+   HEADER Y NAVEGACIÓN
+   Flexbox con space-between: logo a la izquierda, links a la derecha.
+   ========================================================================== */
 .main-header {
-    background-color: var(--color-oscuro);
+  background-color: var(--color-dark);
+  padding: 1rem 2rem;
+  position: sticky; /* queda fijo arriba al hacer scroll */
+  top: 0;
+  z-index: 10;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none; /* saca el punto (viñeta) de cada item de la lista */
+}
+
+/* Cada link es una "pastilla": ícono + texto alineados, con relleno para
+   que el efecto hover tenga cuerpo */
+.nav-links a {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 4px;
+  text-decoration: none; /* saca el subrayado de los links */
+  color: var(--color-text);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  /* La transición va en el estado base, nunca en el hover (Clase 09) */
+  transition: color 0.2s, background-color 0.2s, transform 0.2s;
+}
+
+/* Hover: texto dorado, fondo marrón y el link se eleva un poco */
+.nav-links a:hover {
+  color: var(--color-primary);
+  background-color: var(--color-surface);
+  transform: translateY(-2px);
+}
+
+/* El link de la página actual (class="active" en el HTML) queda en dorado */
+.nav-links a.active {
+  color: var(--color-primary);
+}
+
+/* --- Celular: logo arriba y links debajo, centrados --- */
+@media (max-width: 768px) {
+  .main-header {
     padding: 1rem;
-}
+  }
 
-/* La lista del menú pasa a fila con Flexbox */
-.main-header ul {
-    display: flex;
-    flex-wrap: wrap;           /* si no entran, pasan a la fila de abajo */
-    justify-content: center;   /* centra los links */
-    gap: 1.5rem;               /* espacio solo ENTRE los links */
-    list-style: none;          /* saca las viñetas */
-}
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
 
-.main-header a {
-    color: white;
-    text-decoration: none;     /* saca el subrayado */
-    transition: all 0.3s ease; /* la transición va en el estado base */
-}
-
-.main-header a:hover {
-    color: var(--color-primario);
+  .nav-links {
+    justify-content: center;
+  }
 }

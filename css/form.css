@@ -1,71 +1,50 @@
-#contacto {
-  display: flex;
-  flex-direction: column;
-  align-items: center; /* centra el formulario */
-  padding: 0 1rem 3rem;
+section#contacto {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra el formulario */
+    padding: 1rem;
 }
 
+/* El formulario apila sus campos uno debajo del otro */
 form {
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  width: 100%;
-  max-width: 600px;
-  padding: 1.5rem;
-  background-color: var(--color-surface);
-  border: 1px solid var(--color-primary-dark);
-  border-radius: 8px;
-}
-
-label,
-legend {
-  color: var(--color-accent);
-  font-size: 0.95rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 100%;
+    max-width: 600px;
 }
 
 input,
 select,
 textarea {
-  width: 100%;
-  padding: 0.75rem;
-  font-family: var(--font-body);
-  font-size: 1rem;
-  color: var(--color-text);
-  background-color: var(--color-bg);
-  border: 1px solid var(--color-primary-dark);
-  border-radius: 4px;
-}
-
-/* Resalta el campo en el que está escribiendo el usuario */
-input:focus,
-select:focus,
-textarea:focus {
-  outline: 2px solid var(--color-primary);
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
 }
 
 fieldset {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  padding: 0.75rem 1rem;
-  border: 1px solid var(--color-primary-dark);
-  border-radius: 4px;
+    padding: 0.75rem;
 }
 
 /* Cada radio con su label en una fila */
 .opcion {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
 }
 
+/* Los radios no deben ocupar todo el ancho */
 .opcion input {
-  width: auto; /* los radios no ocupan todo el ancho */
-  padding: 0;
+    width: auto;
 }
 
 .form-botones {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
+    display: flex;
+    gap: 1rem;
+}
+
+/* Los botones de formulario usan el estilo .btn de buttons.css */
+button.btn {
+    border: none;
+    font-size: 1rem;
 }
