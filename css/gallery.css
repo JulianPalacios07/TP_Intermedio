@@ -1,8 +1,9 @@
+
 #galeria {
   padding: 0 1rem 3rem;
 }
 
-/* Las imágenes se envuelven (flex-wrap) según el ancho de la pantalla */
+
 .gallery {
   display: flex;
   flex-wrap: wrap;
@@ -12,9 +13,9 @@
 }
 
 .gallery img {
-  flex: 1 1 250px;   /* base de 250px; reparte el espacio sobrante */
-  height: 220px;     /* misma altura para todas */
-  object-fit: cover; /* se recortan sin deformarse */
+  flex: 1 1 250px;
+  height: 220px;     
+  object-fit: cover; 
   border: 1px solid var(--color-border);
   border-radius: 4px;
   transition: transform 0.3s;

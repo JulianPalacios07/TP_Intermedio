@@ -60,12 +60,10 @@
   transform: translateY(-2px);
 }
 
-/* El link de la página actual (class="active" en el HTML) queda en dorado */
 .nav-links a.active {
   color: var(--color-primary);
 }
 
-/* --- Celular: logo arriba y links debajo, centrados --- */
 @media (max-width: 768px) {
   .main-header {
     padding: 1rem;

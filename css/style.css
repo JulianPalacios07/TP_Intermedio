@@ -1,37 +1,78 @@
-/* === IMPORTACIONES === */
 @import url('./reset.css');
 @import url('./header.css');
 @import url('./footer.css');
-@import url('./hero.css');
 @import url('./buttons.css');
+@import url('./hero.css');
 @import url('./cards.css');
 @import url('./gallery.css');
 @import url('./form.css');
 
 :root {
-    --color-primario: #bb9222;
-    --color-oscuro: #96612B;
-    --color-claro: #000000;
+  --color-primary: #FBB765;       
+  --color-primary-dark: #96612B;  
+  --color-border: #5E4730;        
+  --color-surface: #4B2B18;       
+  --color-dark: #020100;          
 
-    --max-width: 1100px;
+
+  --color-bg: #140C06;           
+  --color-accent: #FFD9A3;        
+  --color-text: #F5E6D3;          
+  --color-muted: #CDB89E;         
+
+  /* Tipografías (la carga desde Google Fonts se agrega en el HTML) */
+  --font-heading: 'Cormorant Garamond', serif;
+  --font-body: 'Poppins', sans-serif;
+
+  --max-width: 1100px;
 }
 
 body {
-    background-color: var(--color-claro);
-    color: var(--color-oscuro);
-    font-family: 'Arial', sans-serif;
-    min-height: 100vh;       
-    display: flex;
-    flex-direction: column; 
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 .page-content {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
 }
-/* === IMÁGENES RESPONSIVAS === */
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+}
+
 img {
-    max-width: 100%;  
-    height: auto;     
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+.page-title {
+  text-align: center;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  margin: 2.5rem 0 0.5rem;
+  color: var(--color-primary);
+}
+
+.section-subtitle {
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: var(--color-muted);
+  margin-bottom: 2rem;
 }
